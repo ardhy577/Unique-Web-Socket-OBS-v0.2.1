@@ -4,12 +4,11 @@ Panel lokal untuk menyiapkan grafis siaran di OBS Studio. Periksa grafis di **Pr
 
 ## Unduh v0.2.1
 
-Unduh **Unique-Web-Socket-OBS-v0.2.1-Public.zip** dari bagian **Releases** di GitHub. Ekstrak paket utama, lalu ekstrak ZIP yang sesuai dengan komputer Anda.
+Unduh **Unique-Web-Socket-OBS-v0.2.1.zip** dari bagian **Releases** di GitHub. Ekstrak paket utama, lalu ekstrak ZIP yang sesuai dengan komputer Anda.
 
 | Platform | ZIP di dalam paket | Buka setelah diekstrak |
 |---|---|---|
 | Windows x64 | `Unique-Web-Socket-OBS-v0.2.1-Windows-x64.zip` | `Unique-Web-Socket-OBS.exe` |
-| macOS Apple Silicon atau Intel | `Unique-Web-Socket-OBS-v0.2.1-macOS.zip` | `Unique Web Socket OBS.app` |
 
 Kedua paket menyertakan Python. Jalankan aplikasi di komputer yang sama dengan OBS Studio. Di Windows, simpan EXE bersama folder `app` dan `runtime`. Di Mac, biarkan Terminal yang dibuka aplikasi berjalan selama overlay digunakan. Paket macOS belum dinotariskan Apple. Peluncuran paket di Windows dan macOS belum diverifikasi langsung pada sistem operasi tersebut.
 
