@@ -1,0 +1,2 @@
+1392dcb5f82ac64c45435cd416c79a033c6b91f8c94382f5e663f8e10750886d  Unique-Web-Socket-OBS-v0.2.1-Windows-x64.zip
+2d16d744bd90adc44efbc1328e54c07536bcd36da4a1e773d1e45df54e25e5e2  Unique-Web-Socket-OBS-v0.2.1-macOS.zip
