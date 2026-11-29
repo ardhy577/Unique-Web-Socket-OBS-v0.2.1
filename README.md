@@ -48,6 +48,6 @@ Draf tersimpan di profil browser yang sama pada alamat panel yang sama. Saat pin
 
 ## Verifikasi unduhan
 
-`SHA256SUMS.txt` berisi checksum kedua ZIP platform. Di Windows, gunakan `Get-FileHash -Algorithm SHA256 <nama-zip>`. Di macOS, gunakan `shasum -a 256 <nama-zip>`. Bandingkan hasilnya dengan baris yang sesuai.
+`SHA256SUMS.txt` berisi checksum kedua ZIP platform. Di Windows, gunakan `Get-FileHash -Algorithm SHA256 <nama-zip>`. Bandingkan hasilnya dengan baris yang sesuai.
 
 Dikembangkan untuk kebutuhan grafis siaran Unique Capture Studio. Lisensi Python dan websockets disertakan dalam paket distribusi masing-masing.
